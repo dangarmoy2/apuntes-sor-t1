@@ -8,7 +8,7 @@
 
 ---
 
-## 🎯 Qué se pedía
+## 🎯 Qué se pedia
 
 Sustituir por completo la versión antigua del repositorio del Bloque 1 por la nueva versión reorganizada del profesor, eliminando tanto el repositorio anterior en GitHub como la carpeta local. Después, generar una nueva copia propia mediante `Use this template`, clonarla en local con su nombre exacto (`B1_Entorno`) y verificar que contiene las tres nuevas carpetas de laboratorio y el commit del `2026-11-26`.
 
